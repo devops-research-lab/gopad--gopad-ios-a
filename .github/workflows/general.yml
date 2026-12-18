@@ -1,21 +1,16 @@
----
 name: general
-
-"on":
+'on':
   push:
     branches:
-      - master
+    - master
   pull_request:
     branches:
-      - master
-
+    - master
+  workflow_dispatch: null
 jobs:
   testing:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Checkout source
-        id: source
-        uses: actions/checkout@v4
-
-...
+    - name: Checkout source
+      id: source
+      uses: actions/checkout@v4
